@@ -1,0 +1,6 @@
+Total Orders: 3
+Total Revenue: 91000.0
+City Revenue:
+Mumbai: 30000.0
+Pune: 55000.0
+Nashik: 6000.0
